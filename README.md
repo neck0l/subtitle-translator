@@ -171,3 +171,7 @@ Contributions are welcome! Feel free to open issues and pull requests.
 2. Run `yarn` and `yarn dev` locally
 3. Add tests / docs when applicable
 4. Submit a PR with a clear description
+
+---
+
+This project is completely free and open-source. If you enjoy it and feel like buying me a coffee, you can optionally tip on [Ko-fi](https://ko-fi.com/neck0l) — zero pressure.
